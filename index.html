@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BIO-OUTDOOR 2025 | Acara Biologi Modern</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #e8f5e9;
+      color: #1b4332;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: linear-gradient(135deg, #2E7D32, #81C784);
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('https://source.unsplash.com/1600x900/?nature,forest') no-repeat center/cover;
+      opacity: 0.3;
+      z-index: -1;
+    }
+    h1 {
+      font-size: 3rem;
+      margin: 0;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    .subtitle {
+      font-size: 1.3rem;
+      opacity: 0.9;
+      margin-top: 10px;
+      animation: fadeIn 2s ease-in-out;
+    }
+    .logo {
+      width: 180px;
+      height: 180px;
+      margin-bottom: 20px;
+      animation: rotateLogo 10s linear infinite;
+    }
+    @keyframes rotateLogo {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+    .section {
+      margin-bottom: 50px;
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 0.8s ease-out;
+    }
+    .section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    h2 {
+      color: #2E7D32;
+      font-size: 2rem;
+      border-bottom: 4px solid #4CAF50;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    .event-card {
+      background-color: white;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .event-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(135deg, #4CAF50, #2E7D32);
+      color: white;
+      padding: 15px 40px;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: bold;
+      margin-top: 20px;
+      transition: all 0.3s;
+    }
+    .cta-button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+    .contact {
+      background-color: #f0f8f0;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    #countdown {
+      font-size: 1.5rem;
+      color: #2E7D32;
+      text-align: center;
+      margin-top: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: linear-gradient(135deg, #2E7D32, #4CAF50);
+      color: white;
+      font-size: 1rem;
+      margin-top: 60px;
+    }
+    @media (max-width: 768px) {
+      h1 { font-size: 2.5rem; }
+      .container { padding: 10px; }
+      .logo { width: 140px; height: 140px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header dengan Logo dan Background Parallax-like -->
+  <header>
+    <!-- Logo SVG Upgrade -->
+    <svg class="logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="45" fill="#4CAF50" opacity="0.8" />
+      <path d="M50 20 Q 30 40, 50 60 Q 70 40, 50 20" fill="#2E7D32" />
+      <path d="M50 60 L40 80 M50 60 L60 80 M45 70 L35 90 M55 70 L65 90" stroke="#8B4513" stroke-width="3" fill="none" />
+      <circle cx="50" cy="10" r="10" fill="#FFC107" />
+      <circle cx="50" cy="10" r="7" fill="#FFD54F" />
+    </svg>
+    <h1>BIO-OUTDOOR 2025</h1>
+    <p class="subtitle">Implementasi Pembelajaran Biologi Berbasis Outdoor Learning untuk Meningkatkan Kesadaran Lingkungan Mahasiswa</p>
+  </header>
+
+  <!-- Container Utama -->
+  <div class="container">
+
+    <!-- Detail Acara -->
+    <div class="section">
+      <h2>📅 Detail Acara</h2>
+      <div class="event-card">
+        <strong>Tanggal:</strong> 10 Desember 2025<br>
+        <strong>Waktu:</strong> 08.00 – 21.00 WIB<br>
+        <strong>Lokasi:</strong> Curug Putri, Bogor<br>
+        <strong>Acara:</strong> Study Lapang dan Malam Keakraban
+      </div>
+      <div id="countdown">Waktu tersisa: <span id="timer"></span></div>
+    </div>
+
+    <!-- Agenda -->
+    <div class="section">
+      <h2>📋 Agenda Harian</h2>
+      <div class="event-card">
+        <strong>08.00–10.00</strong>: Kumpul di lokasi & pembukaan<br>
+        <strong>10.00–13.00</strong>: Study lapang: observasi flora & fauna<br>
+        <strong>13.00–14.00</strong>: Makan siang & diskusi kelompok<br>
+        <strong>14.00–17.00</strong>: Workshop pengolahan sampah organik<br>
+        <strong>17.00–19.00</strong>: Istirahat & foto bersama<br>
+        <strong>19.00–21.00</strong>: Malam keakraban & pertunjukan seni mahasiswa
+      </div>
+    </div>
+
+    <!-- Galeri Gambar (Placeholder) -->
+    <div class="section">
+      <h2>🖼️ Galeri Acara</h2>
+      <div class="gallery">
+        <img src="https://source.unsplash.com/400x300/?nature,waterfall" alt="Curug Putri">
+        <img src="https://source.unsplash.com/400x300/?biology,plants" alt="Flora & Fauna">
+        <img src="https://source.unsplash.com/400x300/?outdoor,learning" alt="Study Lapang">
+        <img src="https://source.unsplash.com/400x300/?campfire,night" alt="Malam Keakraban">
+      </div>
+    </div>
+
+    <!-- Lokasi dengan Embed Map -->
+    <div class="section">
+      <h2>🗺️ Lokasi Acara</h2>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.123456789!2d106.789123456789!3d-6.567890123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69c5b2e80123cd%3A0x8b2cb1e8966016af!2sCurug%20Putri%2C%20Bogor!5e0!3m2!1sen!2sid!4v1694567890123!5m2!1sen!2sid" width="100%" height="300" style="border:0; border-radius:15px;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <!-- Daftar Sekarang -->
+    <div class="section">
+      <h2>🎯 Daftar Sekarang!</h2>
+      <p>Daftarkan dirimu sekarang untuk menjadi bagian dari gerakan kesadaran lingkungan bersama!</p>
+      <a href="https://forms.gle/contoh-link-daftar" class="cta-button">👉 Daftar Sekarang</a>
+      <p style="font-size: 0.9rem; color: #666;">Link pendaftaran akan dikirim via email setelah daftar. (Ganti link ini dengan Google Form milikmu!)</p>
+    </div>
+
+    <!-- Kontak Panitia -->
+    <div class="section">
+      <h2>📬 Kontak Panitia</h2>
+      <div class="contact event-card">
+        Email: <a href="mailto:mkti.fajar79@gmail.com" style="color:#2E7D32;">mkti.fajar79@gmail.com</a><br>
+        Instagram: @himabiologi_stkiparrahmaniyah
+      </div>
+    </div>
+
+    <!-- Mengapa Penting -->
+    <div class="section">
+      <h2>🌱 Mengapa Ini Penting?</h2>
+      <p class="event-card">Pembelajaran biologi tidak harus di dalam kelas. Dengan belajar di alam terbuka, kita membangun kesadaran lingkungan, menghargai keanekaragaman hayati, dan menciptakan generasi yang peduli pada bumi.</p>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Prodi pendidikan Biologi - STKIP Arrahmaniyah<br>
+    "Belajar dari Alam, Hidup untuk Alam" | Dibuat dengan ❤️ oleh Mukti
+  </footer>
+
+  <!-- JavaScript untuk Animasi & Countdown -->
+  <script>
+    // Fade-in Sections on Scroll
+    const sections = document.querySelectorAll('.section');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+    sections.forEach(section => observer.observe(section));
+
+    // Countdown Timer
+    const eventDate = new Date('December 10, 2025 08:00:00').getTime();
+    const timerEl = document.getElementById('timer');
+    const updateTimer = () => {
+      const now = new Date().getTime();
+      const distance = eventDate - now;
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+      timerEl.innerHTML = `${days}h ${hours}j ${minutes}m ${seconds}d`;
+      if (distance < 0) timerEl.innerHTML = 'Acara Sudah Dimulai!';
+    };
+    setInterval(updateTimer, 1000);
+  </script>
+
+</body>
+</html>
